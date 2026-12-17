@@ -18,6 +18,14 @@
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
-    }
+    },
+    "Jenkins": {
+     "commandName": "Project",
+     "launchBrowser": true,
+     "applicationUrl": "https://146.185.178.118:5001;http://146.185.178.118:5000",
+     "environmentVariables": {
+       "ASPNETCORE_ENVIRONMENT": "Development"
+     }
+   }
   }
 }
